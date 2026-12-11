@@ -1,0 +1,18 @@
+# Environment files and secrets
+**/.env
+**/.env.*
+!**/.env.example
+
+# Rust build artifacts
+**/target/
+
+# Frontend generated files
+frontend/dist/
+
+# Kubernetes manifests belong in rustwatch-gitops
+/k8s/
+
+# OS/editor files
+.DS_Store
+.idea/
+.vscode/

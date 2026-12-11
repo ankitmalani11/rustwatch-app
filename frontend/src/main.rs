@@ -274,7 +274,7 @@ fn App() -> impl IntoView {
             </section>
 
             <footer>
-                "RustWatch v1.0.0 | Built with Rust + Leptos + Axum"
+                "RustWatch v1.1.0 | Built with Rust + Leptos + Axum"
             </footer>
 
         </main>
